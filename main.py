@@ -1,5 +1,5 @@
 
-Patientname = 'John'
+Patientname = 'Ruth'
 Age = 20
 Patientstatus= 'new'
 print(Patientname)
